@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="UltimatePOS.Core/UltimatePOS.Core.csproj" />
+  <Project Path="UltimatePOS.Infrastructure/UltimatePOS.Infrastructure.csproj" />
+  <Project Path="UltimatePOS.API/UltimatePOS.API.csproj" />
+  <Project Path="UltimatePOS.WinForms/UltimatePOS.WinForms.csproj" />
+</Solution>
